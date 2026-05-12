@@ -1,0 +1,21 @@
+app/
+ ├── src/
+ │    └── main/
+ │         ├── java/com/example/multilanguageapp/
+ │         │     └── MainActivity.kt
+ │         ├── res/
+ │         │     ├── drawable/
+ │         │     │     ├── background.9.png
+ │         │     │     └── android_background.png
+ │         │     ├── layout/
+ │         │     │     └── activity_main.xml
+ │         │     ├── values/
+ │         │     │     └── strings.xml
+ │         │     ├── values-en/
+ │         │     │     └── strings.xml
+ │         │     ├── values-fr/
+ │         │     │     └── strings.xml
+ │         │     ├── values-de/
+ │         │     │     └── strings.xml
+ │         │     └── values-sw600dp/
+ │         │           └── dimens.xml
